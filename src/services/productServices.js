@@ -1,12 +1,13 @@
 const Product = require("../models/product");
 require("dotenv").config();
 
-const createProductService = async (name, price, imageUrl) => {
+const createProductService = async (name, price, imageUrl, category) => {
     try {
         let result = await Product.create({
             name: name,
             price: price,
             imageUrl: imageUrl,
+            category: category,
         })
         return result;
     } catch (error) {

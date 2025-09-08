@@ -3,6 +3,7 @@ const userRoutes = require('./userRoutes');
 const loginRouter = require('./loginRouter');
 const productRouter = require('./productRouter');
 const auth = require('../middleware/auth');
+const categoryConfigRouter = require('./categoryConfigRouter');
 const routerAPI = express.Router();
 
 
@@ -15,6 +16,7 @@ routerAPI.get("/", (req, res) => {
 routerAPI.use("/", userRoutes);
 routerAPI.use("/", loginRouter);
 routerAPI.use("/product", productRouter);
+routerAPI.use("/category-config", categoryConfigRouter);
 
 
 
